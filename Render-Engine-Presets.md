@@ -9,3 +9,5 @@ Karma: Tested in Houdini 22.
 RenderMan: Tested with RenderMan 27 in Houdini 21.
 
 V-Ray: Tested with V-Ray 7 in Blender 5.
+
+<img width="1700" height="1232" alt="render_engines" src="https://github.com/user-attachments/assets/0bbf1678-52a2-41dc-a50c-5081650eba95" />
