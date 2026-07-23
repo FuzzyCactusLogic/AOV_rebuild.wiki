@@ -2,7 +2,7 @@
 
 The lightgroup regex setting controls what AOV names are assigned as lights and thus to the lightgroup rebuild.
 
-Editing the lightgroup regex requires an understanding of regular expressions, it should be considered an advanced setting and this window is greyed out by default. The default lightgroup regex has a 'catch all' intention and due to the multitude of possible string combinations in AOV naming, although this regex is generally convenient to assign lightgroup AOVs automatically users must always check the 'AOVs Read' column in AOV Management to check lightgroup AOVs have been assigned under the 'LIGHTS READ' list and material AOVs have been listed in the 'MATERIALS READ' list.
+Read only (greyed out) by default, editing the lightgroup regex requires an understanding of regular expressions and it should be considered an advanced setting. The default lightgroup regex has a 'catch all' intention and due to the multitude of possible string combinations in AOV naming, although this regex is generally convenient to assign lightgroup AOVs automatically users must always check the 'AOVs Read' column in AOV Management carefully to see that lightgroup AOVs have been assigned under the 'LIGHTS READ' list and material AOVs have been assigned in the 'MATERIALS READ' list.
 
 At a high level, it enforces three main rules:
 
