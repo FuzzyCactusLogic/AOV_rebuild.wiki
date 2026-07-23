@@ -12,13 +12,13 @@ This rule does have one exception for the additive rebuild, whereby users can ad
 
 ## AOVs Read
 
-Lists LIGHT, MATERIAL & UTILITY AOVs found in the render.
+This column lists LIGHT, MATERIAL & UTILITY AOVs found in the render.
 
-This column is read only to see assigned AOVs that match the corresponding list.
+It's read only (greyed out) by default for users to see assigned AOVs that match the corresponding list, and to prompt users to use the automated 'Render Engine' setting before editing. 
 
-It is editable by checking the 'Edit AOVs Read' button below.
+It is editable by checking on the 'Edit AOVs Read' button below.
 
-If you cannot see AOVs you wish to populate in AOVs Read you can update the Render Engine, cut / paste from UNASSIGNED READ: or update... 'Lightgroup Regex' to re-populate this column.
+If you cannot see AOVs you wish to populate in AOVs Read you can either update the Render Engine, cut / paste from UNASSIGNED READ: or update... 'Lightgroup Regex' to re-populate this column.
 
 ## AOVs Unassigned Read
 
@@ -47,3 +47,7 @@ Add custom utilities found in the render to the 'Utilities' breakout by adding t
 Is where users can add AOVs from previous columns they wish to omit from the breakout.
 
 Cryptomatte layers are added to the OMIT list by default.
+
+## Edit AOVs Read
+
+Off by default. This can be checked on to edit AOVs Read column above.
