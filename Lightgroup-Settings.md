@@ -6,8 +6,8 @@ Editing the lightgroup regex requires an understanding of regular expressions, i
 
 At a high level, it enforces three main rules:
 
-1. It **must contain** a word related to "light" or "hdr".
-2. It **must not contain** the word "filter". This rule was introduced when I started testing with v-ray renders which use "filter" AOVs for advanced rebuilding such as albedo grading. The "lt" in "filter" otherwise assigns "filter" AOVs to the lightgroup rebuild so this rule excludes "filter" while allowing for the light abbreviation "lt".
+1. It must contain a word related to "light" or "hdr".
+2. It must not contain the word "filter". This rule was introduced when I started testing with v-ray renders which use "filter" AOVs for advanced rebuilding such as albedo grading. The "lt" in "filter" otherwise assigns "filter" AOVs to the lightgroup rebuild so this rule excludes "filter" while allowing for the light abbreviation "lt".
 3. It must be formatted using only alphanumeric characters separated by single or double underscores (`_` or `__`).
 
 Breakdown:
@@ -68,7 +68,7 @@ After the lookaheads verify the content, the regex engine actually consumes the 
 
 For more information about regex or to test strings visit..
 
-[[text](url)](https://regex101.com)
+(url)](https://regex101.com)
 
 ## Edit Regex
 
