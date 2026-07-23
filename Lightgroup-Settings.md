@@ -68,7 +68,7 @@ After the lookaheads verify the content, the regex engine actually consumes the 
 
 For more information about regex or to test strings visit..
 
-(url)](https://regex101.com)
+(https://regex101.com)
 
 ## Edit Regex
 
