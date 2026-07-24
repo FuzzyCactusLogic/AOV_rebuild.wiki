@@ -28,4 +28,8 @@
 
 ## Summary
 
-To summarise the rebuild mode options, I recommend the additive method for QCing your lighters work to check for unassigned materials, lights, or denoise filters applied to only specific AOVs and the subtractive method if you need to workaround such issues.
+To summarise the rebuild mode options, 
+
+* I recommend the additive method for QCing your lighters work to check for unassigned materials, lights, or denoise filters applied to only specific AOVs.
+
+* I recommend  the subtractive method if you need to workaround such issues.
