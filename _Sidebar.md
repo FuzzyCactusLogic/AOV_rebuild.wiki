@@ -1,43 +1,25 @@
-**[Home](Home)**
+# [Home](Home)
 
-**[Contents](Contents)**
+# [Contents](Contents)
 
-### [Install](Install)
+# [Install](Install)
 
-## Rebuild Mode
+# [Rebuild Mode](Rebuild-Mode)
 
-[[Rebuild-Mode]]
+# [Render Engine](Render-Engine)
 
-## Render Engine
+# [Lightgroup Settings](Lightgroup-Settings)
 
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Render-Engine
+# [AOV Management](AOV-Management)
 
-## Lightgroup Settings
+# [Breakout Options](Breakout-Options)
 
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Lightgroup-Settings
+# [Breakout Layout](Breakout-Layout)
 
-## AOV Management
+# [Quality Check](Quality-Check)
 
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/AOV-Management
+# [Unassinged Pipe](Unassigned-Pipe)
 
-## Breakout Options
+# [Limitations](Limitations)
 
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Breakout-Options
-
-## Breakout Layout
-
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Breakout-Layout
-
-## Quality Check
-
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Quality-Check
-
-## Unassinged Pipe
-
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Unassigned-Pipe
-
-## Limitations
-
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Limitations
-
-### <kbd>[References](https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/References)</kbd>
+# [References](References)
