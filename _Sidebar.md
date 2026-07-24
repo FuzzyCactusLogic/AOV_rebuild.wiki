@@ -1,14 +1,8 @@
-## Home
+**[Home](Home)**
 
-[[Home]]
+**[Contents](Contents)**
 
-## Contents
-
-[[Contents]]
-
-## Install
-
-[[Install]]
+### [Install](Install)
 
 ## Rebuild Mode
 
@@ -46,6 +40,4 @@ https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Unassigned-Pipe
 
 https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Limitations
 
-## References
-
-https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/References
+### <kbd>[References](https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/References)</kbd>
