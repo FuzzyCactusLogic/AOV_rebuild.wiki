@@ -1,10 +1,18 @@
-## Home<https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki>
+## Home
 
-## Contents<https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Contents>
+[[Home]]
 
-## Install<https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Install>
+## Contents
 
-## Rebuild Mode<https://github.com/FuzzyCactusLogic/AOV_rebuild/wiki/Rebuild-Mode>
+[[Contents]]
+
+## Install
+
+[[Install]]
+
+## Rebuild Mode
+
+[[Rebuild-Mode]]
 
 ## Render Engine
 
