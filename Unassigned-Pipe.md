@@ -1,4 +1,6 @@
-The unassigned pipe allows the user to check that the lighter (or you if you rendered the multipass image you are decomposing / recomposing) assigned all lights and materials in the 3D scene the image was rendered from.
+### About
+
+The unassigned pipe allows the user to check that the lighter assigned all lights and materials in the 3D scene the image was rendered from.
 
 <br><img width="2256" height="525" alt="unassigned_add" src="https://github.com/user-attachments/assets/5808fe54-b2ea-4291-8d9a-5acfdd00bb92" /><br>
 
