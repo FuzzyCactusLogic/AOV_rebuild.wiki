@@ -2,7 +2,7 @@
 
 Linux = '/home/username/.nuke'
 
-Windows = 'C:\Users\username\.nuke'
+Windows = 'C:\Users\username\\.nuke'
 
 Mac = '/Users/username/.nuke'
 
