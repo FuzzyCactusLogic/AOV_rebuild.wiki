@@ -1,6 +1,14 @@
-## Lightgroup Regex
+### About
+
+Lightgroup Settings allows the user to customise how AOV_rebuild automatically assigns AOVs to the lightgroups breakout.
+
+<br><img width="1632" height="94" alt="lightgroup_settings" src="https://github.com/user-attachments/assets/8c9c152c-b946-492c-906b-a6fa1fedceb9" /><br>
+
+### Lightgroup Regex
 
 The lightgroup regex setting controls what AOV names are assigned as lights and thus to the lightgroup rebuild.
+
+<br><img width="1401" height="54" alt="lightgroup_regex" src="https://github.com/user-attachments/assets/406a91ac-c290-4b56-83f0-1c863aee2d18" /><br>
 
 Read only (greyed out) by default, editing the lightgroup regex requires an understanding of regular expressions and it should be considered an advanced setting. The default lightgroup regex has a 'catch all' intention and due to the multitude of possible string combinations in AOV naming, although this regex is generally convenient to assign lightgroup AOVs automatically users must always check the 'AOVs Read' column in AOV Management carefully to see that lightgroup AOVs have been assigned under the 'LIGHTS READ' list and material AOVs have been assigned in the 'MATERIALS READ' list.
 
@@ -70,11 +78,14 @@ For more information about regex or to test strings visit..
 
 (https://regex101.com)
 
-## Edit Regex
+### Edit Regex
 
 Off by default. This can be checked on if you wish to edit Lightgroup Regex
 
-## Ignore case for regex
+<br><img width="1401" height="54" alt="lightgroup_regex_edit" src="https://github.com/user-attachments/assets/e0262e56-a23c-4267-acde-6d9175752eaa" /><br>
+
+### Ignore case for regex
 
 On by default. This setting controls the hidden python command `re.IGNORECASE`. If checked off only lower case letters are valid in Lightgroup Regex.
 
+<img width="1589" height="46" alt="lightgroup_regex_case" src="https://github.com/user-attachments/assets/173fb830-c01e-4374-8cc7-7725cdc480bd" /><br>
