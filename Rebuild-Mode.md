@@ -18,7 +18,7 @@
 
 <br>These distinctions can be important depending on the render you are working with. If your render has unassigned materials or lights, or has denoise filters applied to only specific AOVs (only the beauty for example). If you rebuild with the additive method, comparing against the beauty these differences will be visible.<br>
 
-<br><img width="2496" height="600" alt="rebuild_mode_add_denoise_eg_01" src="https://github.com/user-attachments/assets/7759c153-3204-4bcb-ac6b-ff4060be934e" /><br>
+<br><img width="2496" height="550" alt="rebuild_mode_add_denoise_eg_01" src="https://github.com/user-attachments/assets/7759c153-3204-4bcb-ac6b-ff4060be934e" /><br>
 
 ### divide / multiply loops
 
