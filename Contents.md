@@ -2,6 +2,20 @@
 
 Is based on Daniel Miller's course 'Dynamic Node Graphs with Python in Nuke' which rebuilds materials and lightgroups using a production approved method so users can grade both properties of their render in a safe manner which can be easy to break otherwise by adding and subtracting AOVs down the pipe. It also comes with an 'unassigned pipe' for QCing your lighters work by displaying unassigned AOVs.
 
+v1.1 Features:
+
+Support for the default naming conventions from render engines Arnold, Karma, RenderMan, V-Ray and a Generic option as default.
+
+Additive or Subtractive rebuild modes.
+
+Regex to automate AOV management with user overrides taking priority when manual changes are needed.
+
+Rebuild material and lightgroup AOVs together using divide / multiply loops (Please see Limitations page for full description).
+
+Layout options and simplified UI.
+
+QC option to check unassigned pipe for negative values (negative values will break the rebuild).
+
 ## 2. karma_albedo_raw_rebuild.nk 
 
 Is a template to demonstrate AOV rebuilding with albedo AOVs in Nuke. It won't work for every use case so you will need to rebuild depending on the albedo AOVs you have in your render. To work as a complete rebuild you will first need to use AOV_rebuild.py to breakout all AOVs, then delete out materials that you intend to rebuild with albedo and stitch both templates together manually.
