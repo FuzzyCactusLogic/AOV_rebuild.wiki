@@ -2,6 +2,8 @@
 
 AOV Management is where users can customise a rebuild by overriding automated settings 'Render Engine' and 'Lightgroup Regex' by assigning AOVs to the relevant columns / lists for their rebuild.
 
+<br><img width="1696" height="525" alt="aov_management" src="https://github.com/user-attachments/assets/2424ed3a-6287-41ff-8182-594886be82f8" /><br>
+
 AOVs must be added 1 per line in all columns. Adding multple AOVs to the same line (even with spaces) will break the rebuild.
 
 When transferring AOVs between columns they should be **cut / paste**
