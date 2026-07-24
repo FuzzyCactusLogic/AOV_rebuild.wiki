@@ -6,7 +6,7 @@
 
 <br><img width="462" height="108" alt="rebuild_mode_add" src="https://github.com/user-attachments/assets/64507745-5d2a-4208-8545-5cfc35ef59be" /><br>
 
-<br><img width="2496" height="525" alt="rebuild_mode_add_start" src="https://github.com/user-attachments/assets/231805fb-9ab8-403e-9321-ebf7f0d0de9f" /><br>
+<br><img width="2496" height="500" alt="rebuild_mode_add_start" src="https://github.com/user-attachments/assets/231805fb-9ab8-403e-9321-ebf7f0d0de9f" /><br>
 
 <br><img width="856" height="1321" alt="rebuild_mode_add_DAG" src="https://github.com/user-attachments/assets/10950c39-e054-4fdb-a0d9-afe622d7cb46" /><br>
 
@@ -18,7 +18,7 @@
 
 <br>These distinctions can be important depending on the render you are working with. If your render has unassigned materials or lights, or has denoise filters applied to only specific AOVs (only the beauty for example). If you rebuild with the additive method, comparing against the beauty these differences will be visible.<br>
 
-<br><img width="2496" height="525" alt="rebuild_mode_add_denoise_eg_01" src="https://github.com/user-attachments/assets/7759c153-3204-4bcb-ac6b-ff4060be934e" /><br>
+<br><img width="2496" height="500" alt="rebuild_mode_add_denoise_eg_01" src="https://github.com/user-attachments/assets/7759c153-3204-4bcb-ac6b-ff4060be934e" /><br>
 
 ### divide / multiply loops
 
