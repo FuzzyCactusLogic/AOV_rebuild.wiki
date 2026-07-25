@@ -10,7 +10,7 @@ https://www.sidefx.com/tutorials/refining-karma-renders/
 
 https://www.sidefx.com/docs/houdini/solaris/support/lpe.html
 
-https://www.sidefx.com/docs/houdini/news/21/karma.html#rendering-aovs
+https://www.sidefx.com/docs/houdini/news/22/karma.html#rendering-aovs
 
 https://rmanwiki-27.pixar.com/space/REN27/542234274/Arbitrary+Output+Variables
 
