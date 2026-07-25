@@ -12,6 +12,8 @@ https://www.sidefx.com/docs/houdini/solaris/support/lpe.html
 
 https://www.sidefx.com/docs/houdini/news/22/karma.html#rendering-aovs
 
+http://127.0.0.1:48626/nodes/lop/karmarendersettings
+
 https://rmanwiki-27.pixar.com/space/REN27/542234274/Arbitrary+Output+Variables
 
 https://rmanwiki-27.pixar.com/space/REN27/542234535/Light+Path+Expressions
