@@ -1,6 +1,6 @@
 ### Welcome to the AOV_rebuild wiki!
 
-<br><img width="1699" height="608" alt="panel_default" src="https://github.com/user-attachments/assets/1f495846-5edd-48cc-9172-47ac6e31afb0" />
+<br><img width="1699" height="" alt="panel_default" src="https://github.com/user-attachments/assets/1f495846-5edd-48cc-9172-47ac6e31afb0" />
 
 
 
