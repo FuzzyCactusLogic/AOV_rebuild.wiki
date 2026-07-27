@@ -30,8 +30,12 @@ Is a template to demonstrate AOV rebuilding with raw and filter AOVs in Nuke (as
 
 Was made for an earlier iteration of the project specific to Karma render engine and has been included as a dictionary / sandbox for users to test renders and rebuild AOVs from Karma. It includes EXRs rendered using Peter Arcara's Refining_Karma_Renders.hip from the tutorial series of the same name. These files are too large to upload to GitHub, so I've left a link below for those that want to use them..
 
-https://drive.google.com/file/d/1A-2HKG26n58i4QR5D4tbUSo56mWhFsCM/view?usp=sharing
+https://drive.google.com/file/d/1xFd_NTzeSA4k5ENejdn-RPZtkI2HSJTL/view?usp=sharing
 
-So far AOV_rebuild_karma_examples_v002.nk includes a key of all default and extra render vars available in Karma H22, and some (but not all) of the custom render vars shown in Refining_Karma_Renders and an albedo rebuild demonstrating the AOV_rebuild & karma_albedo_raw_rebuild.nk stitch
+AOV_rebuild_karma_examples_v002.nk includes 
+
+* A key of all default and extra render vars available in Karma H22, and some (but not all) of the custom render vars shown in Refining_Karma_Renders
+* Emissive Objects, Light Sources vs Additive Rebuild Divide / Multiply Loops: Examples (examples to show limitations of AOV_rebuild and how to fix them)
+* An albedo rebuild demonstrating the AOV_rebuild & karma_albedo_raw_rebuild.nk stitch.
 
 AOV_rebuild_karma_examples_v002.nk uses Stamps for instancing and layout purposes so if you're not familiar with Stamps the link is at the bottom of the list of references so you can install it for Nuke.
