@@ -22,7 +22,7 @@
 
 ### divide / multiply loops
 
-<br><img width="1060" height="971" alt="add_div_mult_eg_01" src="https://github.com/user-attachments/assets/9d36bb8d-3f9c-4f0d-a0c8-a7b7d4ed5090" /><br>
+<br><img width="1060" height="" alt="add_div_mult_eg_01" src="https://github.com/user-attachments/assets/9d36bb8d-3f9c-4f0d-a0c8-a7b7d4ed5090" /><br>
 
 <br>It also matters when using divide / multiply loops. Material and lightgroup blocks need to rebuild back to the beauty before being merged to the larger rebuild through a divide / multiply loop. This is because the loop shows the difference between the rebuild and the beauty it's compared against. When testing the tool I found this can be problematic for emissive materials as they can also be considered lights in a 3D scene / render engine. This is a wider topic that highlights a limitation of the tool and requires a wiki page of it's own. Navigate to the 'Limitations' page to see this topic discussed in detail.<br>
 
