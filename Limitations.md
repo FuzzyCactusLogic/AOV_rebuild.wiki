@@ -32,13 +32,13 @@ Take note how Lightgroup Regex assigns visiblelights AOV to the lightgroups rebu
 
 That's not very convenient! Let's think back to the SideFX doc's explanation of LPE's and how emissive objects / light sources render, then look at the problemaic AOV's from the render settings node in Houdini.
 
-<br><img width="2559" height="600" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
+<br><img width="2559" height="590" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
 
 The fix for additive rebuild in this example?
 
 <br><img width="1700" height="640" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
 
-<br><img width="2287" height="600" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
+<br><img width="2287" height="580" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
 
 Because of this I've added a feature to the additive rebuild whereby users can add duplicate AOVs to multiple (material & lightgroup) breakouts. It's not technically correct or relevant to this example but I thought it's a useful option and it comes with a warning to make users aware that duplicate AOVs in material and lightgroups breakouts can break the rebuild. 
 
@@ -59,11 +59,10 @@ As such this is documented as a limitation rather than 'known issue' to be fixed
 
 <br>
 <br>
-<br>
 
 Had enough?
 
-<br><img width="1920" height="1080" alt="red_pill_blue_pill" src="https://github.com/user-attachments/assets/b8d12ba8-bb40-406f-961a-cfe95b635311" /><br>
+<br><img width="1920" height="" alt="red_pill_blue_pill" src="https://github.com/user-attachments/assets/b8d12ba8-bb40-406f-961a-cfe95b635311" /><br>
 
 Jokes aside, there is one other observation worth sharing for those using Houdini 21.0.440. Although LPE events described in the SideFX doc's explain why emission and visiblelights AOVs render as they do, checking my test renders from Refining_Karma_Renders.hip I found emission AOVs rendered as both emissive objects and light sources while visiblelights rendered empty.
 
