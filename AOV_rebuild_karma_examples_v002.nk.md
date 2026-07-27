@@ -18,7 +18,7 @@ Once these are loaded correctly, you might need to update the colorspace knob of
 
 ### Stamps
 
-This script uses Stamps to instance nodes
+This script uses Stamps for instancing and layout purposes so if you're not familiar with Stamps here's the link.
 
 https://github.com/adrianpueyo/Stamps
 
