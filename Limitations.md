@@ -64,8 +64,10 @@ Had enough?
 
 <br><img width="1920" height="" alt="red_pill_blue_pill" src="https://github.com/user-attachments/assets/b8d12ba8-bb40-406f-961a-cfe95b635311" /><br>
 
+### Houdini 21.0.440 LPE Events Error
+
 Jokes aside, there is one other observation worth sharing for those using Houdini 21.0.440. Although LPE events described in the SideFX doc's explain why emission and visiblelights AOVs render as they do, checking my test renders from Refining_Karma_Renders.hip I found emission AOVs rendered as both emissive objects and light sources while visiblelights rendered empty.
 
 <br><img width="2519" height="" alt="limitations_hou_21" src="https://github.com/user-attachments/assets/3be4c9b4-2293-455b-bb48-e128332dcd7e" /><br>
 
-Tt's fixed in Houdini 22.0.368 and possibly in later versions of Houdini 21 but as I haven't tested in other Houdini 21 versions I can't comment on. So just something to be aware of.
+It's fixed in Houdini 22.0.368 and possibly in later versions of Houdini 21 but as I haven't tested in other Houdini 21 versions I can't comment on. So just something to be aware of.
