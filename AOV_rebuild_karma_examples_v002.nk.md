@@ -10,7 +10,7 @@ Download render.zip and extract inside AOV_rebuild_karma_examples folder
 
 <br><img width="594" height="162" alt="render_files_01" src="https://github.com/user-attachments/assets/e346c20f-a56d-42a8-b1d6-a63d7152d5e0" /><br>
 
-Once these are loaded correctly, you might need to update the colorspace knob of each read to match the version of ACES your version of nuke is using.
+Once these are loaded correctly, you might need to update the colorspace knob of each read to match the version of ACES your version of Nuke is using.
 
 <br><img width="1948" height="" alt="examples_v002_reads_01" src="https://github.com/user-attachments/assets/790629fb-6557-4fd1-b697-e25cb45c9cab" /><br>
 
