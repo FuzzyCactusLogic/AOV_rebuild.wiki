@@ -24,6 +24,10 @@ Included in the test nuke script 'AOV_rebuild_karma_examples_v002.nk' are some r
 
 Lets take a tour of the issue here to understand it in full.
 
+### Emissive Objects, Light Sources vs Additive Rebuild Divide / Multiply Loops
+
+**Example 01: Broken Rebuild**
+
 <br><img width="1700" height="" alt="panel_karma_vis_lights_01" src="https://github.com/user-attachments/assets/3cbf4090-7067-43f8-9b77-12790dcb1d76" /><br>
 
 Take note how Lightgroup Regex assigns visiblelights AOV to the lightgroups rebuild.
@@ -35,6 +39,8 @@ That's not very convenient! Let's think back to the SideFX doc's explanation of 
 <br><img width="2559" height="" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
 
 The fix for additive rebuild in this example?
+
+**Example 02: Correct Rebuild**
 
 <br><img width="1700" height="640" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
 
