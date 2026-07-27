@@ -2,7 +2,7 @@
 
 AOV Management is where users can customise a rebuild by overriding automated settings 'Render Engine' and 'Lightgroup Regex' by assigning AOVs to the relevant columns / lists for their rebuild.
 
-<br><img width="1696" height="418" alt="aov_management_main" src="https://github.com/user-attachments/assets/12425b00-20f1-4f35-9f2e-9a0d2d5c96d5" /><br>
+<br><img width="1696" height="" alt="aov_management_main" src="https://github.com/user-attachments/assets/12425b00-20f1-4f35-9f2e-9a0d2d5c96d5" /><br>
 
 AOVs must be added 1 per line in all columns. Adding multple AOVs to the same line (even with spaces) will break the rebuild.
 
@@ -10,7 +10,7 @@ AOVs must be added 1 per line in all columns. Adding multple AOVs to the same li
 
 When transferring AOVs between columns they should be **cut / paste**
 
-<br><img width="1696" height="418" alt="aov_management_duplicates_01" src="https://github.com/user-attachments/assets/1b7cd20a-ca7e-403a-815c-fee52c1eb4bf" /><br>
+<br><img width="1696" height="" alt="aov_management_duplicates_01" src="https://github.com/user-attachments/assets/1b7cd20a-ca7e-403a-815c-fee52c1eb4bf" /><br>
 
 **copy / paste** will leave duplicate AOVs in multiple columns and will trigger a warning message to the user use the AOV in only one column.
 
@@ -18,7 +18,7 @@ When transferring AOVs between columns they should be **cut / paste**
 
 This rule does have one exception for the additive rebuild, whereby users can add duplicate AOvs to multiple (light and material) columns, and is intended for use to workaround a limitation that can occur working with a render that has an empty emission AOV or incomplete materials rebuild due to missing emission, and whereby the emission AOV maybe stored in a custom lightgroup AOV so can be used in both material and lightgroup breakouts. An example of such a render is can be found in the 'Limitations' page.
 
-<br><img width="1696" height="418" alt="aov_management_duplicates_emission_01" src="https://github.com/user-attachments/assets/25def584-0f12-4897-b0bb-8db8543b8437" /><br>
+<br><img width="1696" height="" alt="aov_management_duplicates_emission_01" src="https://github.com/user-attachments/assets/25def584-0f12-4897-b0bb-8db8543b8437" /><br>
 
 <br><img width="500" height="184" alt="aov_management_duplicates_emission_02" src="https://github.com/user-attachments/assets/d4fab366-d8d7-45e4-8d0e-d3f720dedbdc" /><br>
 
