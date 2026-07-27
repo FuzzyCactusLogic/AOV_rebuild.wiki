@@ -12,7 +12,7 @@ As highlighted in the SideFX doc's this is a topic that is often a point of conf
 
 https://www.sidefx.com/docs/houdini/solaris/support/lpe.html
 
-<br><img width="1011" height="550" alt="hou_docs_CL_CO_lpe" src="https://github.com/user-attachments/assets/b484b2f5-2427-4993-ab1d-85c58a8a1dfa" /><br>
+<br><img width="1011" height="" alt="hou_docs_CL_CO_lpe" src="https://github.com/user-attachments/assets/b484b2f5-2427-4993-ab1d-85c58a8a1dfa" /><br>
 
 To show how the difference between emissive objects and light sources can be problematic for AOV_rebuild's additive rebuild divide / multiply loop I made some test renders (download link below) using Refining_Karma_Renders.hip (course link also below)
 
@@ -24,21 +24,21 @@ Included in the test nuke script 'AOV_rebuild_karma_examples_v002.nk' are some r
 
 Lets take a tour of the issue here to understand it in full.
 
-<br><img width="1700" height="640" alt="panel_karma_vis_lights_01" src="https://github.com/user-attachments/assets/3cbf4090-7067-43f8-9b77-12790dcb1d76" /><br>
+<br><img width="1700" height="" alt="panel_karma_vis_lights_01" src="https://github.com/user-attachments/assets/3cbf4090-7067-43f8-9b77-12790dcb1d76" /><br>
 
 Take note how Lightgroup Regex assigns visiblelights AOV to the lightgroups rebuild.
 
-<br><img width="2519" height="590" alt="limitations_hou_22" src="https://github.com/user-attachments/assets/1fb5d901-acb8-4823-81a0-564c81a78819" /><br>
+<br><img width="2519" height="" alt="limitations_hou_22" src="https://github.com/user-attachments/assets/1fb5d901-acb8-4823-81a0-564c81a78819" /><br>
 
 That's not very convenient! Let's think back to the SideFX doc's explanation of LPE's and how emissive objects / light sources render, then look at the problemaic AOV's from the render settings node in Houdini.
 
-<br><img width="2559" height="590" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
+<br><img width="2559" height="" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
 
 The fix for additive rebuild in this example?
 
 <br><img width="1700" height="640" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
 
-<br><img width="2287" height="580" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
+<br><img width="2287" height="" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
 
 Because of this I've added a feature to the additive rebuild whereby users can add duplicate AOVs to multiple (material & lightgroup) breakouts. It's not technically correct or relevant to this example but I thought it's a useful option and it comes with a warning to make users aware that duplicate AOVs in material and lightgroups breakouts can break the rebuild. 
 
@@ -66,6 +66,6 @@ Had enough?
 
 Jokes aside, there is one other observation worth sharing for those using Houdini 21.0.440. Although LPE events described in the SideFX doc's explain why emission and visiblelights AOVs render as they do, checking my test renders from Refining_Karma_Renders.hip I found emission AOVs rendered as both emissive objects and light sources while visiblelights rendered empty.
 
-<br><img width="2519" height="590" alt="limitations_hou_21" src="https://github.com/user-attachments/assets/3be4c9b4-2293-455b-bb48-e128332dcd7e" /><br>
+<br><img width="2519" height="" alt="limitations_hou_21" src="https://github.com/user-attachments/assets/3be4c9b4-2293-455b-bb48-e128332dcd7e" /><br>
 
 Tt's fixed in Houdini 22.0.368 and possibly in later versions of Houdini 21 but as I haven't tested in other Houdini 21 versions I can't comment on. So just something to be aware of.
