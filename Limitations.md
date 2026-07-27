@@ -24,19 +24,19 @@ Included in the test nuke script 'AOV_rebuild_karma_examples_v002.nk' are some r
 
 Lets take a tour of the issue here to understand it in full.
 
-<br><img width="1700" height="700" alt="panel_karma_vis_lights_01" src="https://github.com/user-attachments/assets/3cbf4090-7067-43f8-9b77-12790dcb1d76" /><br>
+<br><img width="1700" height="650" alt="panel_karma_vis_lights_01" src="https://github.com/user-attachments/assets/3cbf4090-7067-43f8-9b77-12790dcb1d76" /><br>
 
 Take note how Lightgroup Regex assigns visiblelights AOV to the lightgroups rebuild.
 
-<br><img width="2519" height="600" alt="limitations_hou_22" src="https://github.com/user-attachments/assets/1fb5d901-acb8-4823-81a0-564c81a78819" /><br>
+<br><img width="2519" height="590" alt="limitations_hou_22" src="https://github.com/user-attachments/assets/1fb5d901-acb8-4823-81a0-564c81a78819" /><br>
 
 That's not very convenient! Let's think back to the SideFX doc's explanation of LPE's and how emissive objects / light sources render, then look at the problemaic AOV's from the render settings node in Houdini.
 
-<br><img width="2559" height="650" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
+<br><img width="2559" height="625" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
 
 The fix for additive rebuild in this example?
 
-<br><img width="1700" height="700" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
+<br><img width="1700" height="650" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
 
 <br><img width="2287" height="625" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
 
