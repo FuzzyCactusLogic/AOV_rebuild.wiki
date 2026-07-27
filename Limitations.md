@@ -24,7 +24,7 @@ Included in the test nuke script 'AOV_rebuild_karma_examples_v002.nk' are some r
 
 Lets take a tour of the issue here to understand it in full.
 
-<br><img width="1700" height="650" alt="panel_karma_vis_lights_01" src="https://github.com/user-attachments/assets/3cbf4090-7067-43f8-9b77-12790dcb1d76" /><br>
+<br><img width="1700" height="640" alt="panel_karma_vis_lights_01" src="https://github.com/user-attachments/assets/3cbf4090-7067-43f8-9b77-12790dcb1d76" /><br>
 
 Take note how Lightgroup Regex assigns visiblelights AOV to the lightgroups rebuild.
 
@@ -36,7 +36,7 @@ That's not very convenient! Let's think back to the SideFX doc's explanation of 
 
 The fix for additive rebuild in this example?
 
-<br><img width="1700" height="650" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
+<br><img width="1700" height="640" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
 
 <br><img width="2287" height="600" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
 
@@ -56,3 +56,10 @@ Specific to the difference between emissive objects and light sources, for users
 * using the subtractive rebuild.
 
 As such this is documented as a limitation rather than 'known issue' to be fixed.
+<br>
+<br>
+<br>
+Had enough?
+<br><img width="1920" height="1080" alt="red_pill_blue_pill" src="https://github.com/user-attachments/assets/b8d12ba8-bb40-406f-961a-cfe95b635311" /><br>
+
+
