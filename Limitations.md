@@ -8,7 +8,7 @@ Compared to the additive rebuild where the composite starts from an empty image 
 
 <br><img width="704" height="433" alt="add_div_mult_eg_02" src="https://github.com/user-attachments/assets/ed87422f-b835-43e2-9b60-3a33e40cc8b3" /><br>
 
-As highlighted in the SideFX doc's this is a topic that is often found to be confusing when encountered...
+As highlighted in the SideFX doc's this is a topic that is often a point of confusion for those who encounter it...
 
 https://www.sidefx.com/docs/houdini/solaris/support/lpe.html
 
@@ -32,15 +32,15 @@ Take note how Lightgroup Regex assigns visiblelights AOV to the lightgroups rebu
 
 That's not very convenient! Let's think back to the SideFX doc's explanation of LPE's and how emissive objects / light sources render, then look at the problemaic AOV's from the render settings node in Houdini.
 
-<br><img width="2559" height="625" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
+<br><img width="2559" height="600" alt="hou_visible_lights" src="https://github.com/user-attachments/assets/0a702899-2ffc-4c5c-bb31-93dde3881a65" /><br>
 
 The fix for additive rebuild in this example?
 
 <br><img width="1700" height="650" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
 
-<br><img width="2287" height="625" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
+<br><img width="2287" height="600" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
 
-Because of this I've added a feature to the additive rebuild whereby users can add duplicate AOVs to multiple (material & lightgroup) breakouts. It's not technically correct or relevant to this rebuild but I thought it might be useful option and it comes with a warning to make users aware that duplicate AOVs in material and lightgroups breakouts will break the rebuild. 
+Because of this I've added a feature to the additive rebuild whereby users can add duplicate AOVs to multiple (material & lightgroup) breakouts. It's not technically correct or relevant to this example but I thought it's a useful option and it comes with a warning to make users aware that duplicate AOVs in material and lightgroups breakouts can break the rebuild. 
 
 <br><img width="500" height="185" alt="warning_emissive_01" src="https://github.com/user-attachments/assets/bbbfe224-1ba4-4c53-9702-f13412b5f932" /><br>
 
