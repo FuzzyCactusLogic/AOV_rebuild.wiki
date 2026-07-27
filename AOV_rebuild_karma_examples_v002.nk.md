@@ -6,6 +6,8 @@ This updated nuke script brings everything (Karma) in the project into one place
 
 To use the render files
 
+https://drive.google.com/file/d/1xFd_NTzeSA4k5ENejdn-RPZtkI2HSJTL/view?usp=sharing
+
 Download render.zip and extract inside AOV_rebuild_karma_examples folder
 
 <br><img width="594" height="162" alt="render_files_01" src="https://github.com/user-attachments/assets/e346c20f-a56d-42a8-b1d6-a63d7152d5e0" /><br>
