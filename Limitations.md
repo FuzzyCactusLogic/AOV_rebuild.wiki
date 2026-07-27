@@ -16,7 +16,7 @@ https://www.sidefx.com/docs/houdini/solaris/support/lpe.html
 
 To show how the difference between emissive objects and light sources can be problematic for AOV_rebuild's additive rebuild divide / multiply loop I made some test renders (download link below) using Refining_Karma_Renders.hip (course link also below)
 
-https://drive.google.com/file/d/1oVDAC-iFaeBTs-isUS_eOqc0xtpHIKxb/view?usp=sharing
+https://drive.google.com/file/d/1A-2HKG26n58i4QR5D4tbUSo56mWhFsCM/view?usp=sharing
 
 https://www.sidefx.com/tutorials/refining-karma-renders/
 
