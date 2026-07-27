@@ -8,4 +8,4 @@ As discussed in the 'Quality Check' page, once all assigned AOVs from a material
 
 That said, real world constraints might not allow for such amendments and the unassigned pipe may still be used if it's checked correctly. The quality check tools will give you the pixel values for your image and if there are no negative values this is a good start point. Otherwise clamping to 0 and / or color correcting to approximate a match to the beauty might suffice but adding the unassigned pipe to a rebuild should always be checked carefully beforehand.
 
-<br><img width="2256" height="525" alt="unassigned_sub" src="https://github.com/user-attachments/assets/513524db-f80b-4dae-9558-6e1be8aeb82a" /><br>
+<br><img width="2256" height="" alt="unassigned_sub" src="https://github.com/user-attachments/assets/513524db-f80b-4dae-9558-6e1be8aeb82a" /><br>
