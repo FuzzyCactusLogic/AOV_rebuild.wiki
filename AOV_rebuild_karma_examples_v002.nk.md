@@ -1,6 +1,6 @@
 ### About
 
-This updated nuke script brings everything (Karma) in the project into one place to show examples of AOV_rebuild and track development in Karma render engine.
+This updated nuke script brings everything (Karma) in the project into one place to show examples of AOV_rebuild and track development of Karma render engine.
 
 ### Render Files
 
