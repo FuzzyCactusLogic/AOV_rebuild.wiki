@@ -8,7 +8,11 @@ To use the render files
 
 https://drive.google.com/file/d/1xFd_NTzeSA4k5ENejdn-RPZtkI2HSJTL/view?usp=sharing
 
-Download render.zip and extract inside AOV_rebuild_karma_examples folder
+Download render.zip and extract inside AOV_rebuild_karma_examples folder where you've place it on disk.
+
+(eg.) _/example/directory/path/AOV_rebuild_karma_examples/renders_
+
+Be sure to keep this script 'AOV_rebuild_karma_examples_v002.nk' in the AOV_rebuild_karma_examples folder for relative file paths to match.
 
 <br><img width="594" height="162" alt="render_files_01" src="https://github.com/user-attachments/assets/e346c20f-a56d-42a8-b1d6-a63d7152d5e0" /><br>
 
