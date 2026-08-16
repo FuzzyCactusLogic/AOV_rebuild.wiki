@@ -2,7 +2,7 @@
 
 Layout options for your rebuild.
 
-<br><img width="320" height="144" alt="breakout_layout" src="https://github.com/user-attachments/assets/6bf6884c-04ac-400d-be2f-f6225c14c1a2" /><br>
+<br><img width="320" height="" alt="breakout_layout" src="https://github.com/user-attachments/assets/6bf6884c-04ac-400d-be2f-f6225c14c1a2" /><br>
 
 
 ### Breakout Direction
