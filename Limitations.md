@@ -1,12 +1,12 @@
 As highlighted in other pages there is a limitation to using divide / multiply loops when rebuilding with materials and lightgroups simultaneously. As separate rebuild blocks they must rebuild back to the beauty before merging to the larger rebuild through a divide / multiply loop, this is because the loop shows the difference between the rebuild and the beauty it's compared against.
 
-<br><img width="462" height="108" alt="rebuild_mode_add" src="https://github.com/user-attachments/assets/42764337-b9da-4bdd-aa9c-9faaaf563ee7" /><br>
+<br><img width="462" height="" alt="rebuild_mode_add" src="https://github.com/user-attachments/assets/42764337-b9da-4bdd-aa9c-9faaaf563ee7" /><br>
 
 In testing AOV_rebuild this became apparent to me for objects / materials that could be considered emissive. Only occurring in the additive rebuild as the subtractive method takes from, and then adds back to the beauty for each AOV, (so taking away then plussing back an empty emission AOV from the beauty does nothing). The emissive objects / materials are still in the (beauty) rebuild B pipe and can be taken from / plussed back if a lightgroup AOV has been assigned to these objects / materials. 
 
 Compared to the additive rebuild where the composite starts from an empty image and each AOV must be plussed back to rebuild the beauty, an empty emission AOV means a missing emission AOV in the materials rebuild breaking the larger rebuild as it's passed through a divide / multiply loop. In the same regard (additive rebuild) if an emissive object / material is rendered through a lightgroup AOV and not an emission AOV, and if there are no other lightgroup AOVs to rebuild the lightgroups block back to beauty before it's passed through a divide / multiply loop, this will break the larger materials & lightgroups rebuild.
 
-<br><img width="704" height="433" alt="add_div_mult_eg_02" src="https://github.com/user-attachments/assets/ed87422f-b835-43e2-9b60-3a33e40cc8b3" /><br>
+<br><img width="704" height="" alt="add_div_mult_eg_02" src="https://github.com/user-attachments/assets/ed87422f-b835-43e2-9b60-3a33e40cc8b3" /><br>
 
 As highlighted in the SideFX doc's this is a topic that is often a point of confusion for those who encounter it...
 
@@ -40,13 +40,13 @@ The fix for additive rebuild in this example?
 
 **Example 02: Correct Rebuild**
 
-<br><img width="1700" height="640" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
+<br><img width="1700" height="" alt="panel_karma_vis_lights_02" src="https://github.com/user-attachments/assets/573e07ad-fa36-438d-8c20-05bd4e5f8c0f" /><br>
 
 <br><img width="2287" height="" alt="rebuild_mats_visiblelights_correct" src="https://github.com/user-attachments/assets/23aec606-f1f0-407a-a898-3fe7c15028cc" /><br>
 
 Because of this I've added a feature to the additive rebuild whereby users can add duplicate AOVs to multiple (material & lightgroup) breakouts. It's not technically correct or relevant to this example but I thought it's a useful option and it comes with a warning to make users aware that duplicate AOVs in material and lightgroups breakouts can break the rebuild. 
 
-<br><img width="500" height="185" alt="warning_emissive_01" src="https://github.com/user-attachments/assets/bbbfe224-1ba4-4c53-9702-f13412b5f932" /><br>
+<br><img width="500" height="" alt="warning_emissive_01" src="https://github.com/user-attachments/assets/bbbfe224-1ba4-4c53-9702-f13412b5f932" /><br>
 
 Thanks to Todd Manus [www.itodd.net](http://www.itodd.net/) for drawing this issue to my attention.
 
