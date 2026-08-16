@@ -4,7 +4,7 @@
 
 
 
-<br>AOV_rebuild is project to automate multipass EXR decomposition and recomposition in Nuke, it includes a python script (AOV_rebuild.py) that can be installed to perform an additive or subtractive AOV rebuild in Nuke when a multipass EXR read node is appended upstream.
+<br>AOV_rebuild is a project to automate multipass EXR decomposition and recomposition in Nuke, it includes a python script (AOV_rebuild.py) that can be installed to perform an additive or subtractive AOV rebuild in Nuke when a multipass EXR read node is appended upstream.
 
 This tool currently includes naming convention presets for render engines Arnold, Karma, RenderMan and V-Ray. 
 
