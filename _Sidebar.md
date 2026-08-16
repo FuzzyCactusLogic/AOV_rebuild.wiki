@@ -18,7 +18,7 @@
 
 # [Quality Check](Quality-Check)
 
-# [Unassinged Pipe](Unassigned-Pipe)
+# [Unassigned Pipe](Unassigned-Pipe)
 
 # [Limitations](Limitations)
 
